@@ -57,8 +57,8 @@ export default function Home() {
       <div className="blob a" />
       <div className="blob b" />
       <main>
-        <span className="badge">🚧 Em construção</span>
-        <h1>Em construção</h1>
+        <span className="badge">🚧 Em obras</span>
+        <h1>Em obras</h1>
         <p className="description">
           Estamos nesse exato momento reconstruindo o TabNews, um lugar na
           internet para quem trabalha com tecnologia e precisa comsumir
